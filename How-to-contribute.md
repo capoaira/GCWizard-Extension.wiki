@@ -1,7 +1,7 @@
 # Set up environment
 1. Please create a fork
 2. Setup your Fork on your local PC (git clone)
-3. run `npm install` in the base directory of your repo
+3. run `npm install` in the base directory of your repo (Check out [nodejs.org](https://nodejs.org) if you're new to Node.js)
 
 # How to test
 How you can test your local changes depends on the browser you are using.
