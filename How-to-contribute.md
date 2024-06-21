@@ -3,6 +3,21 @@
 2. Setup your Fork on your local PC (git clone)
 3. run `npm install` in the base directory of your repo (Check out [nodejs.org](https://nodejs.org) if you're new to Node.js)
 
+# Linter and Formatter
+This project uses ESLint and prettier to ensure code quality
+If you're using VSCode just install the extensions `dbaeumer.vscode-eslint` and `esbenp.prettier-vscode`. 
+
+If you're not use VS Code, you may find a similar extension for your program.
+If not, you can run it in your terminal:
+```sh
+# Linter:
+npm run lint
+# or to fix errors
+npm run lint:fix
+# Formater
+npm run format
+```
+
 # How to test
 How you can test your local changes depends on the browser you are using.
 ### Firefox
